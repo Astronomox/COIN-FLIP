@@ -334,7 +334,7 @@ export default function App() {
           padding: "6px 16px", borderRadius: 100, marginBottom: 16,
           background: BLUE + "08",
         }}>
-          COIN FLIP
+          COIN FLIP · WEBGL
         </div>
         <h1 style={{
           margin: 0, fontSize: "clamp(34px,5.5vw,58px)", fontWeight: 900,
